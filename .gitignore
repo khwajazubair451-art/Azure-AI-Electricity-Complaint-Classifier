@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.azure/
+.vscode/
+app_backup.py
